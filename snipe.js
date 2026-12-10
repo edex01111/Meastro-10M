@@ -1,5 +1,5 @@
 // ============================================
-//TRADE PADRE BOT — COMPLETE UPDATED VERSION
+//NOVA TRADING BOT — COMPLETE UPDATED VERSION
 // Jupiter V6 + Multi-Wallet + 2.5% SOL Commission (normal address)
 // Sniper TP/SL + Trade History + PNL + Referrals + Admin Broadcast
 // ============================================
@@ -1138,16 +1138,10 @@ async function showMainMenu(ctx, edit = false) {
       feeNote = '\n💎 *Trade with low fees* — Use referral link';
     }
     
-    const message = `🚀 Welcome to Padre – The Fastest & Most Feature-Complete Memecoin Trading Web App on the Market!
-
-🔥 Built by Ex-Jump Trading Engineers  
-⚡ Lightning-Fast Wallet & X Tracking  
-⏱ Unbeatable Trade Execution  
-👌 1-Click Trading  
-📉 Trailing Stop Loss  
-💰 Highest Cashback
-💎 Hundreds More Features
-
+    const message = `🚀Welcome to Nova - the Fastest All-In-One Trading Platform. 🚨 Real-time pump detection
+💳 Instant wallet alerts
+🎯 Auto TP/SL management
+🤖 Smart trade execution
 --------------------------------- ${feeNote}\n━━━━━━━━━━━━━━━━━━━━━━━\n📊 Today PNL: ${pnlEmoji} ${pnlSign}$${Math.abs(todayPnl).toFixed(2)}\n\n${walletInfo}\n\nPaste a Solana contract address to analyze`;
     const keyboard = Markup.inlineKeyboard([
       [Markup.button.callback('💼 Wallet', 'menu_wallet')],
