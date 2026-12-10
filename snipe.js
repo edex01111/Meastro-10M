@@ -1138,7 +1138,17 @@ async function showMainMenu(ctx, edit = false) {
       feeNote = '\n💎 *Trade with low fees* — Use referral link';
     }
     
-    const message = `💊 *Trade padre Bot*\n\n*Your AI Trading Assistant on Solana* ⚡\n━━━━━━━━━━━━━━━━━━━━━━━\n🚨 Real-time pump detection\n💳 Instant wallet alerts\n🎯 Auto TP/SL management\n🤖 Smart trade execution${feeNote}\n━━━━━━━━━━━━━━━━━━━━━━━\n📊 Today PNL: ${pnlEmoji} ${pnlSign}$${Math.abs(todayPnl).toFixed(2)}\n\n${walletInfo}\n\nPaste a Solana contract address to analyze`;
+    const message = `🚀 Welcome to Padre – The Fastest & Most Feature-Complete Memecoin Trading Web App on the Market!
+
+🔥 Built by Ex-Jump Trading Engineers  
+⚡ Lightning-Fast Wallet & X Tracking  
+⏱ Unbeatable Trade Execution  
+👌 1-Click Trading  
+📉 Trailing Stop Loss  
+💰 Highest Cashback
+💎 Hundreds More Features
+
+--------------------------------- ${feeNote}\n━━━━━━━━━━━━━━━━━━━━━━━\n📊 Today PNL: ${pnlEmoji} ${pnlSign}$${Math.abs(todayPnl).toFixed(2)}\n\n${walletInfo}\n\nPaste a Solana contract address to analyze`;
     const keyboard = Markup.inlineKeyboard([
       [Markup.button.callback('💼 Wallet', 'menu_wallet')],
       [Markup.button.callback('📊 Positions', 'menu_positions'), Markup.button.callback('🚀 Buy', 'menu_buy')],
