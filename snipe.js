@@ -229,7 +229,7 @@ async function getSolPriceWithCache() {
 // ============================================
 // CONFIGURATION
 // ============================================
-const BOT_TOKEN           = process.env.BOT_TOKEN;
+const BOT_TOKEN           = process.env.BOT_TOKEN || process.env.TELEGRAM_BOT_TOKEN;
 const SOLANA_RPC          = process.env.SOLANA_RPC || 'https://api.mainnet-beta.solana.com';
 
 // Hardcoded admin ID + .env admins
